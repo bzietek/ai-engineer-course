@@ -1,0 +1,33 @@
+[project]
+name = "ai-engineer-course"
+version = "0.1.0"
+description = "Kurs Junior AI Engineer: ćwiczenia, testy i projekty"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "httpx>=0.27",
+    "typer>=0.12",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.7",
+    "mypy>=1.13",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["moduly"]
+addopts = "--import-mode=importlib -q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"kurs/kurs.py" = ["E501"]
