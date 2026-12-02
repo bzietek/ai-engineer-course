@@ -1,6 +1,6 @@
 # Algorytmy w Pythonie (LeetCode)
 
-Moduł R: Rozmowy i portfolio · około 850 min (10 dni nauki)
+Moduł R: Rozmowy i portfolio · około 850 min (13 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

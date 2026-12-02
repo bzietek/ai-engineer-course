@@ -1,6 +1,6 @@
 # PROJEKT 1: Asystent prawa pracy
 
-Moduł 5: RAG, embeddingi i bazy wektorowe · około 155 min (2 dni nauki)
+Moduł 5: RAG, embeddingi i bazy wektorowe · około 155 min (3 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

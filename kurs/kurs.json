@@ -35,13 +35,13 @@
       ]
      },
      {
-      "tytul": "Grupowanie i odwracanie",
-      "min": 40,
-      "opis": "`grupuj_po(rekordy, klucz)` grupuje listę słowników po wartości klucza; `odwroc_slownik(d)` zamienia klucze z wartościami, a przy powtórzonych wartościach zbiera klucze w listę; `unikalne_w_kolejnosci(seq)` usuwa duplikaty, zachowując kolejność.",
+      "tytul": "Grupowanie",
+      "min": 15,
+      "opis": "`grupuj_po(rekordy, klucz)` grupuje listę słowników po wartości klucza i pomija rekordy bez tego klucza.",
       "linki": [
        [
-        "List comprehensions",
-        "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+        "dict.setdefault",
+        "https://docs.python.org/3/library/stdtypes.html#dict.setdefault"
        ],
        [
         "defaultdict",
@@ -50,9 +50,24 @@
       ]
      },
      {
-      "tytul": "Testy i commit",
-      "min": 15,
-      "opis": "W katalogu głównym repo uruchom `uv run pytest moduly/01-python-git/01-kolekcje-funkcje`. Gdy wszystko jest zielone, zrób commit `py1: kolekcje i funkcje`.",
+      "tytul": "Odwracanie i unikalne",
+      "min": 25,
+      "opis": "`odwroc_slownik(d)` zamienia klucze z wartościami, a przy powtórzonych wartościach zbiera klucze w listę; `unikalne_w_kolejnosci(seq)` usuwa duplikaty, zachowując kolejność. Podpowiedź do drugiej: słowniki pamiętają kolejność wstawiania.",
+      "linki": [
+       [
+        "List comprehensions",
+        "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+       ],
+       [
+        "dict.fromkeys",
+        "https://docs.python.org/3/library/stdtypes.html#dict.fromkeys"
+       ]
+      ]
+     },
+     {
+      "tytul": "Wszystkie testy zielone",
+      "min": 10,
+      "opis": "W katalogu głównym repo uruchom `uv run pytest moduly/01-python-git/01-kolekcje-funkcje`. Wszystkie testy muszą przejść.",
       "linki": [
        [
         "uv: pierwsze kroki",

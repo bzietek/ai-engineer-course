@@ -1,6 +1,6 @@
 # PyTorch i transformery
 
-Moduł 8: ML i matematyka (powtórka pod rozmowy) · około 145 min (2 dni nauki)
+Moduł 8: ML i matematyka (powtórka pod rozmowy) · około 145 min (3 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

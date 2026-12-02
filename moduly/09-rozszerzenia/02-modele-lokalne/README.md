@@ -1,6 +1,6 @@
 # Ollama i vLLM
 
-Moduł 9: Rozszerzenia · około 85 min (1 dzień nauki)
+Moduł 9: Rozszerzenia · około 85 min (2 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

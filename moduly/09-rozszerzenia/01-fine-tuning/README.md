@@ -1,6 +1,6 @@
 # Fine-tuning z LoRA
 
-Moduł 9: Rozszerzenia · około 150 min (2 dni nauki)
+Moduł 9: Rozszerzenia · około 150 min (3 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

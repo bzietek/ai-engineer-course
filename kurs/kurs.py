@@ -26,13 +26,15 @@ MODULY = [
     "`top_n(liczniki, n)` zwraca n par (słowo, liczba) malejąco, a przy remisie alfabetycznie; "
     "`splaszcz(listy)` spłaszcza listę list o jeden poziom.",
     [("Dictionaries", PYDOC + "tutorial/datastructures.html#dictionaries"), ("collections.Counter", PYDOC + "library/collections.html#collections.Counter"), ("sorted i key", PYDOC + "howto/sorting.html")]),
-   ("Grupowanie i odwracanie", 40,
-    "`grupuj_po(rekordy, klucz)` grupuje listę słowników po wartości klucza; "
+   ("Grupowanie", 15,
+    "`grupuj_po(rekordy, klucz)` grupuje listę słowników po wartości klucza i pomija rekordy bez tego klucza.",
+    [("dict.setdefault", PYDOC + "library/stdtypes.html#dict.setdefault"), ("defaultdict", PYDOC + "library/collections.html#collections.defaultdict")]),
+   ("Odwracanie i unikalne", 25,
     "`odwroc_slownik(d)` zamienia klucze z wartościami, a przy powtórzonych wartościach zbiera klucze w listę; "
-    "`unikalne_w_kolejnosci(seq)` usuwa duplikaty, zachowując kolejność.",
-    [("List comprehensions", PYDOC + "tutorial/datastructures.html#list-comprehensions"), ("defaultdict", PYDOC + "library/collections.html#collections.defaultdict")]),
-   ("Testy i commit", 15,
-    "W katalogu głównym repo uruchom `uv run pytest moduly/01-python-git/01-kolekcje-funkcje`. Gdy wszystko jest zielone, zrób commit `py1: kolekcje i funkcje`.",
+    "`unikalne_w_kolejnosci(seq)` usuwa duplikaty, zachowując kolejność. Podpowiedź do drugiej: słowniki pamiętają kolejność wstawiania.",
+    [("List comprehensions", PYDOC + "tutorial/datastructures.html#list-comprehensions"), ("dict.fromkeys", PYDOC + "library/stdtypes.html#dict.fromkeys")]),
+   ("Wszystkie testy zielone", 10,
+    "W katalogu głównym repo uruchom `uv run pytest moduly/01-python-git/01-kolekcje-funkcje`. Wszystkie testy muszą przejść.",
     [("uv: pierwsze kroki", "https://docs.astral.sh/uv/getting-started/")]),
   ]},
   {"id": "py2", "katalog": "02-klasy-wyjatki", "tytul": "Klasy, dataclasses i wyjątki", "zadania": [

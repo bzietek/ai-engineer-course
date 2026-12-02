@@ -8,7 +8,12 @@ Aplikacja z planem dnia, listą zadań, powtórkami i quizami: **[Ścieżka AI E
 ## Jak wygląda dzień (100 minut)
 
 1. **15 min: quiz.** Otwórz aplikację, zakładka Dziś, przycisk „Start quizu”. Quiz dotyczy lekcji, która czeka na powtórkę.
-2. **85 min: zadania.** Aplikacja pokazuje następne zadanie, folder w tym repo i materiały. Rób zadania po kolei i odhaczaj je.
+2. **70 min: zadania.** Aplikacja pokazuje następne zadanie, folder w tym repo i materiały. Rób zadania po kolei i odhaczaj je. Czego nie skończysz, przechodzi na następny dzień.
+3. **15 min: zamknięcie dnia.** Notatka w aplikacji (co było nowe, czego nie rozumiem, pytanie na rozmowę), potem commit i push:
+   ```bash
+   git add -A && git commit -m "py1: opis tego, co zrobiłeś" && git push
+   ```
+   Ten blok jest stały: kiedy timer go pokaże, przerywasz zadanie, nawet w połowie.
 
 Utknąłeś? W Claude Code w tym repo:
 

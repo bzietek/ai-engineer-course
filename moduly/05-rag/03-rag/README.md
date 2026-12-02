@@ -1,6 +1,6 @@
 # RAG: chunking, hybryda, reranking, cytaty
 
-Moduł 5: RAG, embeddingi i bazy wektorowe · około 215 min (3 dni nauki)
+Moduł 5: RAG, embeddingi i bazy wektorowe · około 215 min (4 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

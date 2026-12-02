@@ -1,6 +1,6 @@
 # Tokeny, kontekst i koszty
 
-Moduł 4: LLM przez API i prompt engineering · około 85 min (1 dzień nauki)
+Moduł 4: LLM przez API i prompt engineering · około 85 min (2 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

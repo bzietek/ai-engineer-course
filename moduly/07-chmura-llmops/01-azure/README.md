@@ -1,6 +1,6 @@
 # Azure: kontenery i modele
 
-Moduł 7: Chmura, LLMOps i bezpieczeństwo · około 220 min (3 dni nauki)
+Moduł 7: Chmura, LLMOps i bezpieczeństwo · około 220 min (4 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

@@ -11,7 +11,7 @@ from pathlib import Path
 from kurs import MODULY
 
 ROOT = Path(__file__).resolve().parent.parent
-MIN_NA_ZADANIA = 85  # 100 min dziennie = 15 min quizu + 85 min zadań
+MIN_NA_ZADANIA = 70  # 100 min dziennie = 15 min quizu + 70 min zadań + 15 min notatki i commit
 
 
 def lekcja_json(modul: dict, lekcja: dict) -> dict:

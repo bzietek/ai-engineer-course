@@ -1,6 +1,6 @@
 # Embeddingi i wyszukiwanie semantyczne
 
-Moduł 5: RAG, embeddingi i bazy wektorowe · około 160 min (2 dni nauki)
+Moduł 5: RAG, embeddingi i bazy wektorowe · około 160 min (3 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

@@ -1,6 +1,6 @@
 # pandas na danych NYC Taxi
 
-Moduł 2: Dane: SQL, NumPy, pandas · około 165 min (2 dni nauki)
+Moduł 2: Dane: SQL, NumPy, pandas · około 165 min (3 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 

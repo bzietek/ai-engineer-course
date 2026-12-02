@@ -1,6 +1,6 @@
 # Rozmowa behawioralna
 
-Moduł R: Rozmowy i portfolio · około 80 min (1 dzień nauki)
+Moduł R: Rozmowy i portfolio · około 80 min (2 dni nauki)
 
 Rób zadania po kolei. Odhaczaj je w aplikacji, a postęp i powtórki policzą się same.
 
