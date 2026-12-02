@@ -36,3 +36,9 @@ def test_unikalne_w_kolejnosci():
     assert unikalne_w_kolejnosci([3, 1, 3, 2, 1]) == [3, 1, 2]
     assert unikalne_w_kolejnosci(["b", "a", "b"]) == ["b", "a"]
     assert unikalne_w_kolejnosci([]) == []
+
+
+def test_odwroc_slownik_dluzsze_klucze():
+    assert odwroc_slownik({"ala": 1, "ola": 1}) == {1: ["ala", "ola"]}
+    assert odwroc_slownik({"ala": 1, "ola": 1, "ela": 1}) == {1: ["ala", "ola", "ela"]}
+    assert odwroc_slownik({"ala": 1, "kot": 2}) == {1: "ala", 2: "kot"}

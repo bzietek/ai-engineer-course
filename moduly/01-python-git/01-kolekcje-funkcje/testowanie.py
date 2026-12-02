@@ -1,7 +1,3 @@
-from collections import Counter 
-import string
-import itertools
-
 # 1.
 # tekst = 'Ala ma kota, a kot ma Alę.'
 # # tekst = tekst.lower()
@@ -15,7 +11,7 @@ import itertools
 
 # liczniki = {"b": 2, "a": 2, "c": 5, "d": 1}
 # liczniki = sorted(liczniki.items(), key=lambda p: (-p[1], p[0]))
-# liczniki = dict(itertools.islice(liczniki.items(), 3)) 
+# liczniki = dict(itertools.islice(liczniki.items(), 3))
 # print(liczniki[:3])
 
 
@@ -31,8 +27,8 @@ import itertools
 #         if rekord[klucz] in wynik:
 #            wynik[rekord[klucz]].append(rekord)
 #         else:
-#             wynik[rekord[klucz]] = [rekord] 
-    
+#             wynik[rekord[klucz]] = [rekord]
+
 
 # print(wynik)
 
@@ -43,11 +39,12 @@ import itertools
 testowy = {"a": 1, "b": 2, "c": 1}
 wynik = {}
 for key, value in testowy.items():
-    if value in wynik:
-        wynik[value] = list(wynik[value])
-        wynik[value].append(key)
-        # list(wynik[value]).append(key)
-    else:
+    if value not in wynik:
         wynik[value] = key
+    elif value in wynik and isinstance(wynik[value], str):
+        wynik[value] = [wynik[value], key]
+    else:
+        wynik[value].append(key)
+
 
 print(wynik)
